@@ -91,7 +91,6 @@ Digital-Marketing-Ad-Click-Prediction/
 │
 ├── Logistic Regression Project(Digital Marketing).ipynb
 ├── ad_click_data - LMS.csv
-|__
 └── README.md
 
 
